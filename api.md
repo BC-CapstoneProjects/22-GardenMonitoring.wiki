@@ -1,0 +1,1 @@
+# Autonomous Garden Monitoring API:
