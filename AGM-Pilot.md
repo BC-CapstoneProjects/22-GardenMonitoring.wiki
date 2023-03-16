@@ -9,7 +9,10 @@ To start the application, we currently recommend opening AGM-Pilot in PyCharm ID
 ##### 1. View gardens
 Entering a value of 1 into the console will show all gardens tied to the account.
 After all gardens appear, enter the name of the garden to activate, or enter q to go back to the previous options.  
-##### 2. Create a new garden : Creates a new garden
+##### 2. Create a new garden 
+Entering a value of 2 into the console allows for the creation of a new garden provided your garden name is unique and formatted correctly.
 ##### 3. Sync garden data
+Entering a value of 3 into the console allows the user to sync all images currently in the AGM-Pilot images folder to any currently <i>active</i> gardens.  In order to activate one or more gardens, follow the steps for "View gardens" in the user-guide.
 ##### 4. Start garden monitoring
+Entering a value of 4 into the console allows the program to establish a connection to your DJI Tello.  After successfully connecting, the DJI Tello will give the user a 2 second warning before taking off.  The DJI Tello will scan the vicinity, navigate to any nearby plants, and take their picture. 
  
