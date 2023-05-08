@@ -12,7 +12,8 @@ To start the application, cd into the api directory and run <code>npm start</cod
 #### - editLabel 
 Replaces the first "disease" value with the passed {{label}} parameter in the request. 
 ##### Parameters: 
-###### - <bold>{{plantId}}</bold> is a number that matches any `Plant_{{plantId}}` JSON file in the api/public/scans directory.  
+###### - <bold>{{plantId}}</bold> is a Number that matches any `Plant_{{plantId}}` JSON file in the api/public/scans directory.  
+###### - <bold>{{label}}</bold> is a String that will replace the first disease label for the passed {{plantId}}.
 ##### Example: <code>http://localhost:9000/editLabel/plant/{{plantId}}/{{label}}</code>
 
 #### - getGardenNames 
