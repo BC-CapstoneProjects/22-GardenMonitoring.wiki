@@ -9,23 +9,23 @@ AGM-API is built using NodeJS and the Express framework.  The AGM-API provides c
 To start the application, cd into the api directory and run <code>npm start</code>.
 <br><br>
 ## API routes:
-#### - editLabel 
+#### - editLabel (DELETE)
 <code>http://localhost:9000/editLabel/plant/{{plantId}}/{{label}}</code>
 ##### Parameters: 
 ###### - <bold>{{plantId}}</bold> is a Number that matches any `Plant_{{plantId}}` JSON file in the api/public/scans directory.  
 ###### - <bold>{{label}}</bold> is a String that will replace the first disease label for the passed {{plantId}}.
 ##### Example: <code>http://localhost:9000/editLabel/plant/0/Healthy</code>
 
-#### - getGardenNames 
+#### - getGardenNames (GET)
 
 
-#### - getImage
+#### - getImage (GET)
 
 
-#### - getPlantJson
+#### - getPlantJson (GET)
 
 
-#### - getScans
+#### - getScans (GET)
 
 
 
