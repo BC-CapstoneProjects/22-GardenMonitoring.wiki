@@ -8,7 +8,7 @@ AGM-API is built using NodeJS and the Express framework.  The AGM-API provides c
 ## Getting Started: 
 To start the application, cd into the api directory and run <code>npm start</code>.
 <br><br>
-### API routes:
+## API routes:
 #### - editLabel 
 
 #### - getGardenNames 
