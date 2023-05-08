@@ -15,7 +15,7 @@ To start the application, cd into the api directory and run <code>npm start</cod
 ###### - <bold>{{plantId}}</bold> is a Number that matches any `Plant_{{plantId}}` JSON file in the api/public/scans directory.  
 ###### - <bold>{{label}}</bold> is a String that will replace the first disease label for the passed {{plantId}}.
 ##### Example: <code>http://localhost:9000/editLabel/plant/0/Healthy</code>
-###### Note: If the client passes and empty value for {{label}}, no changes will be made to the passed {{plantId}}.
+###### *Note: If the client passes and empty value for {{label}}, no changes will be made to the passed {{plantId}}.
 
 #### - getGardenNames (GET)
 
