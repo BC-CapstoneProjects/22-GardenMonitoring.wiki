@@ -17,17 +17,32 @@ To start the application, cd into the api directory and run <code>npm start</cod
 > ###### *Note: If the client passes and empty value for {{label}}, no changes will be made to the passed {{plantId}}.<br><br>
 
 #### - getGardenNames (GET) <i> Uses AWS S3 client </i>
-##### 
-
+> <code>http://localhost:9000/</code>
+> ##### Parameters: 
+> ###### - <bold>{{}}</bold>   
+> ##### Example: <code>http://localhost:9000/</code>
+> ###### *Note: <br><br>
 
 #### - getImage (GET) <i> Uses AWS S3 client </i>
-
+> <code>http://localhost:9000/</code>
+> ##### Parameters: 
+> ###### - <bold>{{}}</bold>   
+> ##### Example: <code>http://localhost:9000/</code>
+> ###### *Note: <br><br>
 
 #### - getPlantJson (GET)
-
+> <code>http://localhost:9000/</code>
+> ##### Parameters: 
+> ###### - <bold>{{}}</bold>   
+> ##### Example: <code>http://localhost:9000/</code>
+> ###### *Note: <br><br>
 
 #### - getScans (GET) <i> Uses AWS DynamoDB client </i>
-
+> <code>http://localhost:9000/</code>
+> ##### Parameters: 
+> ###### - <bold>{{}}</bold>   
+> ##### Example: <code>http://localhost:9000/</code>
+> ###### *Note: <br><br>
 
 
  
