@@ -16,16 +16,17 @@ To start the application, cd into the api directory and run <code>npm start</cod
 ##### Example: <code>http://localhost:9000/editLabel/plant/0/Healthy</code>
 ###### *Note: If the client passes and empty value for {{label}}, no changes will be made to the passed {{plantId}}.<br><br>
 
-#### - getGardenNames (GET)
+#### - getGardenNames (GET) <i> Uses AWS S3 client </i>
+##### 
 
 
-#### - getImage (GET)
+#### - getImage (GET) <i> Uses AWS S3 client </i>
 
 
 #### - getPlantJson (GET)
 
 
-#### - getScans (GET)
+#### - getScans (GET) <i> Uses AWS DynamoDB client </i>
 
 
 
